@@ -1,0 +1,6 @@
+{
+  "name": "still-working",
+  "version": "0.1.0",
+  "description": "Animated gradient glow bar above the prompt while Claude is working",
+  "types": "./types/index.d.ts"
+}

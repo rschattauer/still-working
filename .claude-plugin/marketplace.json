@@ -1,0 +1,11 @@
+{
+  "name": "still-working",
+  "owner": { "name": "rschattauer" },
+  "plugins": [
+    {
+      "name": "still-working",
+      "source": "./plugins/still-working",
+      "description": "Animated gradient glow bar above the prompt while Claude is working"
+    }
+  ]
+}
