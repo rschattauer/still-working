@@ -1,6 +1,6 @@
 # still-working
 
-![The still-working line glowing on the message box in the Claude desktop app](docs/screenshot.png)
+![The still-working line appearing on the message box and drifting while Claude works](docs/demo.gif)
 
 A Claude Code mod that makes it obvious when Claude is working. While a turn runs, a thin
 line in Google's blue, red, yellow and green glows on the top edge of the message box,
@@ -12,6 +12,8 @@ Claude is idle.
 - **Only background subagents running:** a dimmer, slower glow.
 - **Reduced motion:** the colors stay still. The animation also rests while the window is not focused.
 - **Terminal:** a static colored line above the prompt instead.
+
+![The still-working line glowing on the message box in the Claude desktop app](docs/screenshot.png)
 
 ## Install
 
