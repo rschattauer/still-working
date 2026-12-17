@@ -1,5 +1,7 @@
 # still-working
 
+![The still-working line glowing on the message box in the Claude desktop app](docs/screenshot.png)
+
 A Claude Code mod that makes it obvious when Claude is working. While a turn runs, a thin
 line in Google's blue, red, yellow and green glows on the top edge of the message box,
 fading out toward both ends, its colors drifting to the right. It disappears the moment
